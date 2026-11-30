@@ -17,3 +17,12 @@ Registered town planner (TOPREC, NITP) and founder of UrbanInsights, building ge
 Example planning limits only; GPS accuracy ± a few metres; Minna→WGS84 conversion accurate to a few metres.
 
 Contact: soajayi@urbaninsightltd.com · urbaninsightltd.com
+
+| 2 | Lagos Lagoon NDVI & NDWI from Sentinel-2 – water ≈17,500 ha, threshold sensitivity | [week02](week02/week02_lagoon_ndvi_ndwi.ipynb) |
+
+## Week 2 highlights
+- Loaded Sentinel-2 imagery (UTM 31N, 20 m) with rasterio and computed NDVI and NDWI with NumPy.
+- About 17,500 ha of open water (42%) and 4,100 ha of dense vegetation in a 41,700 ha study area around Lagos Lagoon.
+- Verified by hand calculation; water extent robust to threshold choice (±2%), vegetation not (more than twofold).
+
+![Lagos Lagoon NDVI and NDWI](week02_lagoon_maps.png)
