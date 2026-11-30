@@ -26,3 +26,10 @@ Contact: soajayi@urbaninsightltd.com · urbaninsightltd.com
 - Verified by hand calculation; water extent robust to threshold choice (±2%), vegetation not (more than twofold).
 
 ![Lagos Lagoon NDVI and NDWI](week02_lagoon_maps.png)
+
+## Copyright
+© 2026 Ajayi Sunday Olusoji / UrbanInsights Integrated Service Limited. All rights reserved.
+This repository is shared to show my learning and work. You may view it, but please do not
+copy, republish or use the code, maps or text without written permission.
+Contact: info@urbaninsightltd.com
+Satellite data: contains modified Copernicus Sentinel-2 data (2024–2025).
